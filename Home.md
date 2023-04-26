@@ -20,3 +20,4 @@ String s1 = new String("abc");
 のとき、
 - s1: 参照型変数。スタックに存在する。
 - s2: 右辺のStringインスタンスはヒープに存在する。Stringインスタンスが参照している文字列リテラルは定数プールに存在する。
+![Java_String_MemoryImage](https://user-images.githubusercontent.com/5336084/234717225-c5f00aee-2f44-4e31-a4ed-e3291546e75c.png)
