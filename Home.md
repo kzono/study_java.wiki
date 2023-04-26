@@ -8,3 +8,15 @@ Welcome to the study_java wiki!
 
 - [Is Method area still present in Java 8?](https://stackoverflow.com/questions/50163218/is-method-area-still-present-in-java-8)
 - [Java Memory Management for Java Virtual Machine (JVM)](https://www.betsol.com/blog/java-memory-management-for-java-virtual-machine-jvm/)
+
+String の比較：　"==" と equals()
+https://wandbox.org/permlink/EiKXADzYgFSBIubv
+
+# String のインスタンスを作るとき、文字列リテラルのコピーを作るか？
+Stringは immutable。文字列リテラルは定数プールに存在する。なので、
+```
+String s1 = new String("abc");
+```
+のとき、
+- s1: 参照型変数。スタックに存在する。
+- s2: 右辺のStringインスタンスはヒープに存在する。Stringインスタンスが参照している文字列リテラルは定数プールに存在する。
